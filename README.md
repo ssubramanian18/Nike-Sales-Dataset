@@ -1,4 +1,4 @@
-# Sales Data Cleaning & Exploratory Analysis
+# Sales Data Cleaning & Exploratory Analysi
 
 ## 📌 Project Overview
 
