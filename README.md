@@ -8,7 +8,7 @@ The goal was to improve data quality, uncover business insights, and create visu
 
 ---
 
-# 🎯 Objectives & 
+# 🎯 Objectives & Goals
 
 - Build a data-cleaning pipeline using Python
 - Improve dataset quality and consistency
